@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight ASA495   - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/acdfa3</link>
-        <description><![CDATA[📅 Saturday, November 28, 2026
-✈ Flight of the day: ASA495   (Unknown Airline)
+        <title>Flight TVF29RD  - Unknown Airline</title>
+        <link>https://opensky-network.org/aircraft/39de4b</link>
+        <description><![CDATA[📅 Sunday, November 29, 2026
+✈ Flight of the day: TVF29RD  (Unknown Airline)
 🛫 From: Unknown
 🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/acdfa3]]></description>
-        <pubDate>Sat, 28 Nov 2026 17:52:24 GMT</pubDate>
-        <guid>ASA495  -2026-11-28</guid>
+🔗 Track live here: https://opensky-network.org/aircraft/39de4b]]></description>
+        <pubDate>Sun, 29 Nov 2026 18:24:12 GMT</pubDate>
+        <guid>TVF29RD -2026-11-29</guid>
       </item>
     </channel>
   </rss>
