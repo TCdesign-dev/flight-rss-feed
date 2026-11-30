@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight TVF29RD  - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/39de4b</link>
-        <description><![CDATA[📅 Sunday, November 29, 2026
-✈ Flight of the day: TVF29RD  (Unknown Airline)
+        <title>Flight VXP309   - Unknown Airline</title>
+        <link>https://opensky-network.org/aircraft/ab1667</link>
+        <description><![CDATA[📅 Monday, November 30, 2026
+✈ Flight of the day: VXP309   (Unknown Airline)
 🛫 From: Unknown
 🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/39de4b]]></description>
-        <pubDate>Sun, 29 Nov 2026 18:24:12 GMT</pubDate>
-        <guid>TVF29RD -2026-11-29</guid>
+🔗 Track live here: https://opensky-network.org/aircraft/ab1667]]></description>
+        <pubDate>Mon, 30 Nov 2026 23:00:17 GMT</pubDate>
+        <guid>VXP309  -2026-11-30</guid>
       </item>
     </channel>
   </rss>
