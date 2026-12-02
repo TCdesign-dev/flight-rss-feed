@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight VXP309   - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/ab1667</link>
-        <description><![CDATA[📅 Monday, November 30, 2026
-✈ Flight of the day: VXP309   (Unknown Airline)
-🛫 From: Unknown
-🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/ab1667]]></description>
-        <pubDate>Mon, 30 Nov 2026 23:00:17 GMT</pubDate>
-        <guid>VXP309  -2026-11-30</guid>
+        <title>Flight AA7249 - American Airlines</title>
+        <link>https://www.flightradar24.com/data/flights/AA7249</link>
+        <description><![CDATA[📅 Wednesday, December 2, 2026
+✈ Flight of the day: AA7249 (American Airlines)
+🛫 From: Heathrow
+🛬 To: Cote D'azur International Airport
+🔗 Track live here: https://www.flightradar24.com/data/flights/AA7249]]></description>
+        <pubDate>Wed, 02 Dec 2026 07:24:26 GMT</pubDate>
+        <guid>AA7249-2026-12-02</guid>
       </item>
     </channel>
   </rss>
