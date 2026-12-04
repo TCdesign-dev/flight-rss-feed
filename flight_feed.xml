@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight EWG5TH   - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/3c5ee5</link>
-        <description><![CDATA[📅 Thursday, December 3, 2026
-✈ Flight of the day: EWG5TH   (Unknown Airline)
+        <title>Flight DCM4046  - Unknown Airline</title>
+        <link>https://opensky-network.org/aircraft/a09262</link>
+        <description><![CDATA[📅 Friday, December 4, 2026
+✈ Flight of the day: DCM4046  (Unknown Airline)
 🛫 From: Unknown
 🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/3c5ee5]]></description>
-        <pubDate>Thu, 03 Dec 2026 12:09:51 GMT</pubDate>
-        <guid>EWG5TH  -2026-12-03</guid>
+🔗 Track live here: https://opensky-network.org/aircraft/a09262]]></description>
+        <pubDate>Fri, 04 Dec 2026 18:33:28 GMT</pubDate>
+        <guid>DCM4046 -2026-12-04</guid>
       </item>
     </channel>
   </rss>
