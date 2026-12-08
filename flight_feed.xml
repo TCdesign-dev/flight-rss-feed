@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight CGF1907  - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/4520d2</link>
-        <description><![CDATA[📅 Monday, December 7, 2026
-✈ Flight of the day: CGF1907  (Unknown Airline)
+        <title>Flight OAH708   - Unknown Airline</title>
+        <link>https://opensky-network.org/aircraft/801694</link>
+        <description><![CDATA[📅 Tuesday, December 8, 2026
+✈ Flight of the day: OAH708   (Unknown Airline)
 🛫 From: Unknown
 🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/4520d2]]></description>
-        <pubDate>Mon, 07 Dec 2026 23:28:15 GMT</pubDate>
-        <guid>CGF1907 -2026-12-07</guid>
+🔗 Track live here: https://opensky-network.org/aircraft/801694]]></description>
+        <pubDate>Tue, 08 Dec 2026 21:39:08 GMT</pubDate>
+        <guid>OAH708  -2026-12-08</guid>
       </item>
     </channel>
   </rss>
