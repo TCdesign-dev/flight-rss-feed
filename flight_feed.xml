@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight OAH708   - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/801694</link>
-        <description><![CDATA[📅 Tuesday, December 8, 2026
-✈ Flight of the day: OAH708   (Unknown Airline)
-🛫 From: Unknown
-🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/801694]]></description>
-        <pubDate>Tue, 08 Dec 2026 21:39:08 GMT</pubDate>
-        <guid>OAH708  -2026-12-08</guid>
+        <title>Flight EC5109 - easyJet</title>
+        <link>https://www.flightradar24.com/data/flights/EC5109</link>
+        <description><![CDATA[📅 Thursday, December 10, 2026
+✈ Flight of the day: EC5109 (easyJet)
+🛫 From: Berlin Brandenburg Airport
+🛬 To: Lanzarote
+🔗 Track live here: https://www.flightradar24.com/data/flights/EC5109]]></description>
+        <pubDate>Thu, 10 Dec 2026 00:27:42 GMT</pubDate>
+        <guid>EC5109-2026-12-10</guid>
       </item>
     </channel>
   </rss>
