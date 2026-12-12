@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight K4860 - Kalitta Air</title>
-        <link>https://www.flightradar24.com/data/flights/K4860</link>
-        <description><![CDATA[📅 Friday, December 11, 2026
-✈ Flight of the day: K4860 (Kalitta Air)
-🛫 From: El Nuevo Dorado International
-🛬 To: Miami International Airport
-🔗 Track live here: https://www.flightradar24.com/data/flights/K4860]]></description>
-        <pubDate>Fri, 11 Dec 2026 02:57:59 GMT</pubDate>
-        <guid>K4860-2026-12-11</guid>
+        <title>Flight 2C8530 - CMA CGM Air Cargo</title>
+        <link>https://www.flightradar24.com/data/flights/2C8530</link>
+        <description><![CDATA[📅 Saturday, December 12, 2026
+✈ Flight of the day: 2C8530 (CMA CGM Air Cargo)
+🛫 From: Noibai International
+🛬 To: Ted Stevens Anchorage International Airport
+🔗 Track live here: https://www.flightradar24.com/data/flights/2C8530]]></description>
+        <pubDate>Sat, 12 Dec 2026 02:58:05 GMT</pubDate>
+        <guid>2C8530-2026-12-12</guid>
       </item>
     </channel>
   </rss>
