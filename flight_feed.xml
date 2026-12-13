@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight 2C8530 - CMA CGM Air Cargo</title>
-        <link>https://www.flightradar24.com/data/flights/2C8530</link>
-        <description><![CDATA[📅 Saturday, December 12, 2026
-✈ Flight of the day: 2C8530 (CMA CGM Air Cargo)
-🛫 From: Noibai International
-🛬 To: Ted Stevens Anchorage International Airport
-🔗 Track live here: https://www.flightradar24.com/data/flights/2C8530]]></description>
-        <pubDate>Sat, 12 Dec 2026 02:58:05 GMT</pubDate>
-        <guid>2C8530-2026-12-12</guid>
+        <title>Flight GB6015 - ABX Air</title>
+        <link>https://www.flightradar24.com/data/flights/GB6015</link>
+        <description><![CDATA[📅 Sunday, December 13, 2026
+✈ Flight of the day: GB6015 (ABX Air)
+🛫 From: Mariscal Sucre
+🛬 To: Miami International Airport
+🔗 Track live here: https://www.flightradar24.com/data/flights/GB6015]]></description>
+        <pubDate>Sun, 13 Dec 2026 01:40:54 GMT</pubDate>
+        <guid>GB6015-2026-12-13</guid>
       </item>
     </channel>
   </rss>
