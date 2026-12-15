@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight DE432 - Condor</title>
-        <link>https://www.flightradar24.com/data/flights/DE432</link>
-        <description><![CDATA[📅 Monday, December 14, 2026
-✈ Flight of the day: DE432 (Condor)
-🛫 From: Berlin Brandenburg Airport
-🛬 To: Hurghada
-🔗 Track live here: https://www.flightradar24.com/data/flights/DE432]]></description>
-        <pubDate>Mon, 14 Dec 2026 01:28:30 GMT</pubDate>
-        <guid>DE432-2026-12-14</guid>
+        <title>Flight OO4940 - American Airlines</title>
+        <link>https://www.flightradar24.com/data/flights/OO4940</link>
+        <description><![CDATA[📅 Tuesday, December 15, 2026
+✈ Flight of the day: OO4940 (American Airlines)
+🛫 From: Shreveport Regional Airport
+🛬 To: Charlotte Douglas
+🔗 Track live here: https://www.flightradar24.com/data/flights/OO4940]]></description>
+        <pubDate>Tue, 15 Dec 2026 07:12:01 GMT</pubDate>
+        <guid>OO4940-2026-12-15</guid>
       </item>
     </channel>
   </rss>
