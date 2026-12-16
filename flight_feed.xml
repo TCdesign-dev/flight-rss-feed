@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight OO4940 - American Airlines</title>
-        <link>https://www.flightradar24.com/data/flights/OO4940</link>
-        <description><![CDATA[📅 Tuesday, December 15, 2026
-✈ Flight of the day: OO4940 (American Airlines)
-🛫 From: Shreveport Regional Airport
-🛬 To: Charlotte Douglas
-🔗 Track live here: https://www.flightradar24.com/data/flights/OO4940]]></description>
-        <pubDate>Tue, 15 Dec 2026 07:12:01 GMT</pubDate>
-        <guid>OO4940-2026-12-15</guid>
+        <title>Flight MQ3654 - American Airlines</title>
+        <link>https://www.flightradar24.com/data/flights/MQ3654</link>
+        <description><![CDATA[📅 Wednesday, December 16, 2026
+✈ Flight of the day: MQ3654 (American Airlines)
+🛫 From: Municipal
+🛬 To: Dallas/Fort Worth International
+🔗 Track live here: https://www.flightradar24.com/data/flights/MQ3654]]></description>
+        <pubDate>Wed, 16 Dec 2026 04:36:20 GMT</pubDate>
+        <guid>MQ3654-2026-12-16</guid>
       </item>
     </channel>
   </rss>
