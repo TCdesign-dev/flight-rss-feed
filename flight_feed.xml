@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight JBU2181  - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/a39be7</link>
-        <description><![CDATA[📅 Monday, December 21, 2026
-✈ Flight of the day: JBU2181  (Unknown Airline)
+        <title>Flight AXB2237  - Unknown Airline</title>
+        <link>https://opensky-network.org/aircraft/801615</link>
+        <description><![CDATA[📅 Tuesday, December 22, 2026
+✈ Flight of the day: AXB2237  (Unknown Airline)
 🛫 From: Unknown
 🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/a39be7]]></description>
-        <pubDate>Mon, 21 Dec 2026 19:37:39 GMT</pubDate>
-        <guid>JBU2181 -2026-12-21</guid>
+🔗 Track live here: https://opensky-network.org/aircraft/801615]]></description>
+        <pubDate>Tue, 22 Dec 2026 17:19:24 GMT</pubDate>
+        <guid>AXB2237 -2026-12-22</guid>
       </item>
     </channel>
   </rss>
