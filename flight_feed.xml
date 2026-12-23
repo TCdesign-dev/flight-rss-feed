@@ -5,15 +5,15 @@
       <link>https://github.com/TCdesign-dev/flight-rss-feed</link>
       <description>Daily flights with live tracking</description>
       <item>
-        <title>Flight AXB2237  - Unknown Airline</title>
-        <link>https://opensky-network.org/aircraft/801615</link>
-        <description><![CDATA[📅 Tuesday, December 22, 2026
-✈ Flight of the day: AXB2237  (Unknown Airline)
+        <title>Flight TVF8230  - Unknown Airline</title>
+        <link>https://opensky-network.org/aircraft/39de4d</link>
+        <description><![CDATA[📅 Wednesday, December 23, 2026
+✈ Flight of the day: TVF8230  (Unknown Airline)
 🛫 From: Unknown
 🛬 To: Unknown
-🔗 Track live here: https://opensky-network.org/aircraft/801615]]></description>
-        <pubDate>Tue, 22 Dec 2026 17:19:24 GMT</pubDate>
-        <guid>AXB2237 -2026-12-22</guid>
+🔗 Track live here: https://opensky-network.org/aircraft/39de4d]]></description>
+        <pubDate>Wed, 23 Dec 2026 16:57:14 GMT</pubDate>
+        <guid>TVF8230 -2026-12-23</guid>
       </item>
     </channel>
   </rss>
